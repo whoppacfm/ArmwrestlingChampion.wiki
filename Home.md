@@ -1,5 +1,3 @@
-Welcome to the ArmwrestlingChampion wiki!
-
 Armwrestling Career Simulation Game
 
 ![3](https://user-images.githubusercontent.com/13801775/181356000-0d632fd0-ef66-413c-ae1a-8c134cb0a870.jpg)
