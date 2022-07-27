@@ -1,5 +1,4 @@
 Welcome to the ArmwrestlingChampion wiki!
-![1](https://user-images.githubusercontent.com/13801775/181355990-7941c8b4-a039-452b-a1ff-84a2aadbb7b2.jpg)
 ![3](https://user-images.githubusercontent.com/13801775/181356000-0d632fd0-ef66-413c-ae1a-8c134cb0a870.jpg)
 ![4](https://user-images.githubusercontent.com/13801775/181356009-c79ab7ec-fe22-4452-b129-a89309945ded.jpg)
 ![5](https://user-images.githubusercontent.com/13801775/181356014-dbe64f2c-acea-497e-9bfa-3bbb6ed4839a.jpg)
